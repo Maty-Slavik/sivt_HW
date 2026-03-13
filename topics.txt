@@ -1,0 +1,31 @@
+Probrané učivo:
+    Operační systémy
+    Programovací jazyky
+    C++
+        úvod
+        proměnné
+        datové typy
+        podmínky
+        funkce
+        struktury a pole
+        cykly
+    OOP
+        třídy
+        objekty
+        metody
+        konstruktory
+        zapouzdření
+        dědičnost
+        polymorfismus
+    Verzovací systémy
+        význam
+        sledování změn
+        spolupráce
+        git a základní příkazy
+            git branch
+            git merge a řešení konfliktů
+        práce s GitHubem
+    Web a cloudové služby
+        vývoj webových aplikací
+        frontend
+        HTML
