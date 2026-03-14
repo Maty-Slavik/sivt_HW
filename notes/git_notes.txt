@@ -1,0 +1,6 @@
+základní git příkazy:
+    git status - ukáže stav změn
+    git init - vytvoří repozitář
+    git add - přidá změny do staging area
+    git commit - vytvoří verzi
+    git push - zašle změny na GitHub
