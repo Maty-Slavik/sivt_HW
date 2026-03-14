@@ -29,3 +29,6 @@ Probrané učivo:
         vývoj webových aplikací
         frontend
         HTML
+
+Další probrané učivo:
+    (přidá se po další hodině)
